@@ -1,0 +1,6 @@
+# Copia este archivo como  src/main/java/db.properties  (desarrollo local con Eclipse)
+# y escribe tus datos reales. Ese archivo NO se sube a GitHub (está en .gitignore).
+db.servidor=TU_SERVIDOR.mssql.somee.com
+db.nombre=TU_BASE_DE_DATOS
+db.usuario=TU_USUARIO
+db.password=TU_CONTRASENA

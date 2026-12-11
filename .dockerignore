@@ -1,0 +1,6 @@
+.git
+target
+*.md
+sql
+db.properties
+.env

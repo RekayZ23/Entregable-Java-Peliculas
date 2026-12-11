@@ -1,0 +1,19 @@
+# Credenciales: NUNCA subir
+db.properties
+src/main/java/db.properties
+src/main/resources/db.properties
+.env
+
+# Librerías (se descargan con Maven)
+src/main/webapp/WEB-INF/lib/
+
+# Compilados y archivos de Eclipse
+target/
+bin/
+build/
+*.class
+.classpath
+.project
+.settings/
+.metadata/
+*.war
